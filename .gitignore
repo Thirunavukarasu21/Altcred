@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+serviceAccountKey.json
+serviceAccountKey.txt
+/uploads/
+/static/uploads/
